@@ -22,3 +22,10 @@ By default, the SMTP protocol works on three ports:
 * Port 465 - this is the port used if you want to send messages using SMTP securely 
 
 ### Terms Used:
+**MailServer:**
+A mail server is a computer application. This application receives incoming emails from the local users (people within same domain) as well as remote senders and forwards outgoing email for delivery. A computer having such an application installed can also be called as a mail server. 
+
+**DNS:**
+The DNS stands for Domain Name System. The purpose of the DNS is to translate the domain names to the IP addresses and vice-versa. The DNS is used here to find out the mail server of the other side. This information is retrieved from the DNS and the email message is sent to the particular email address.
+
+****## How Email Works:****
