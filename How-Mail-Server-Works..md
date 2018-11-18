@@ -35,6 +35,7 @@ The next step is DNS lookup. The system sends a request to find out the correspo
 
 The next step is transferring the message between the mail servers. The SMTP protocol is used for this communication.
 Every message that comes into an email server and before the message itself come the connection it comes from is suspects.Email Server examine your ip to see if you are from bad neighbourhood. There are lot of databases that check and update list of bad ip addresses.If your ip was there then your connection will simply be rejected before you even have started the conversation.There are many spam filters.
+
 **Spam Checks:**
 * Check Your ip against real time data base.
 * Check your headers are correct.
