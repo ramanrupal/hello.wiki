@@ -28,4 +28,4 @@ A mail server is a computer application. This application receives incoming emai
 **DNS:**
 The DNS stands for Domain Name System. The purpose of the DNS is to translate the domain names to the IP addresses and vice-versa. The DNS is used here to find out the mail server of the other side. This information is retrieved from the DNS and the email message is sent to the particular email address.
 
-****## How Email Works:****
+## How Email Works:
