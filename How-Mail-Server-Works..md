@@ -14,7 +14,7 @@ POST OFFICE PROTOCOL VERSION 3.This protocol is also used for incoming emails. T
 * Port 110 - this is the default POP3 non-encrypted port
 * Port 995 - this is the port you need to use if you want to connect using POP3 securely
 
-SMTP:
+### SMTP:
 SIMPLE MAIL TRANSFER PROTOCOL.It is used to send mails to email servers.
 By default, the SMTP protocol works on three ports:
 * Port 25 - this is the default SMTP non-encrypted port
